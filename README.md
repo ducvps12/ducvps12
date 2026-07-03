@@ -1,6 +1,6 @@
 <!-- ==== HERO ============================================================ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF6B6B,50:EE5A24,100:F79F1F&text=ducvps12%20%F0%9F%91%8B&fontAlign=50&fontAlignY=38&fontSize=52&fontColor=ffffff&desc=Founder%20of%20ducvps.com%20%7C%20MTD%20Ecosystem&descAlign=50&descAlignY=60&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF6B6B,50:EE5A24,100:F79F1F&text=ducvps12%20%F0%9F%91%8B&fontAlign=50&fontAlignY=38&fontSize=52&fontColor=ffffff&desc=Founder%20of%20maitienduc.com%20%7C%20MTD%20Ecosystem&descAlign=50&descAlignY=60&animation=fadeIn" />
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 ## 🧠 About Me
 - 💻 Passionate about **automation, web infrastructure, and scalable systems**.
 - 🧩 Focused on **performance, UX, and business sustainability**.
-- 🚀 Founder of **[ducvps.com](https://ducvps.com)** — building the **MTD Ecosystem**.
+- 🚀 Founder of **[maitienduc.com](https://maitienduc.com)** — building the **MTD Ecosystem**.
 - 🌱 Also active in **charity & community projects** (e.g., *Khoen On* — support for children in mountainous areas).
 - ✨ Always open for **collaboration** on open-source, tech & education.
 - ⚡ Motto: turning ideas into real products people actually use.
@@ -27,7 +27,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=fff&style=for-the-badge)](https://t.me/ducvps12)
 [![TikTok](https://img.shields.io/badge/TikTok-000000?logo=tiktok&logoColor=fff&style=for-the-badge)](https://tiktok.com/@ducvps12)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=fff&style=for-the-badge)](https://youtube.com/@ducvps12)
-[![Website](https://img.shields.io/badge/ducvps.com-FF6B6B?logo=googlechrome&logoColor=fff&style=for-the-badge)](https://ducvps.com)
+[![Website](https://img.shields.io/badge/maitienduc.com-FF6B6B?logo=googlechrome&logoColor=fff&style=for-the-badge)](https://maitienduc.com)
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
@@ -122,8 +122,8 @@
 <!-- ==== SUPPORT / VISIT ================================================= -->
 
 <p align="center">
-  <a href="https://ducvps.com">
-    <img src="https://img.shields.io/badge/Visit%20ducvps.com-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <a href="https://maitienduc.com">
+    <img src="https://img.shields.io/badge/Visit%20maitienduc.com-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://wescan.vn/mtdlive">
     <img src="https://img.shields.io/badge/Donate%20%E2%80%94%20Khoen%20On%20%F0%9F%8C%B1-27ae60?style=for-the-badge&logo=heart&logoColor=white" />
