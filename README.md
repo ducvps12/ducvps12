@@ -30,11 +30,12 @@
 
 ---
 
-## Featured Project
+## Featured Projects
 
 | Project | Stack | Status |
 |:--------|:------|:-------|
 | [**Tàn Ngọc Ký**](https://kimochi.online) — 2.5D Xianxia Action RPG (PC & Android Landscape) | Godot 4.7 Mono (C#), .NET 8 Authoritative WS, React/Vite, Tailwind v4, Nginx Edge Shield | Live Beta (`kimochi.online`) |
+| [**game-secops-perf-lessons**](https://github.com/ducvps12/game-secops-perf-lessons) — Production SecOps, Economy & 2.5D Perf Agent Skill | MIT, Markdown Skill + Zero-Dependency Python 3 Static Scanner | Open Source (`main`) |
 
 ---
 
